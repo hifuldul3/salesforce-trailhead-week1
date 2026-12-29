@@ -7,25 +7,30 @@
 **Challenge:** Challenge 95
 
 ## Purpose
-This repository is the working record for the Salesforce Week 1 challenge. It will contain learning notes, Python practice, baseline observations, and genuine evidence of completed work.
+Working record for Week 1 learning, Python practice, baseline observations, and genuine evidence.
 
-## Week 1 work checklist
-- [ ] Verify Python and VS Code setup
-- [x] Install and verify Git for Windows
-- [x] Configure Git username and email locally
-- [ ] Complete Python fundamentals practice
-- [ ] Complete five conditional and loop exercises
-- [ ] Record baseline results honestly
-- [ ] Capture screenshots of actual work
-
-## Environment
-- Python: 3.13.5 (verified in PowerShell)
+## Verified development environment
+- Python: 3.13.17 (verified in the VS Code terminal)
 - Visual Studio Code: 1.150.0 (version reported by student)
 - Git: 2.56.1.windows.2 (verified in PowerShell)
 
-## Repository structure
-- `baseline_assessment.md` – record initial skills and observations
+## Repository contents
+- `baseline_assessment.md` – baseline worksheet; complete honestly after attempting each skill
 - `day1_salesforce.py` – first Python practice program
-- `exercises/` – additional practice exercises
+- `exercises/01_even_or_odd.py`
+- `exercises/02_number_sign.py`
+- `exercises/03_largest_of_three.py`
+- `exercises/04_multiplication_table.py`
+- `exercises/05_sum_to_n.py`
 
-> **Integrity note:** A checked item means the action was verified. Do not mark learning tasks complete or claim Trailhead badges/certifications until they have actually been earned.
+## Week 1 checklist
+- [x] Install and verify Git for Windows
+- [x] Configure Git username and email locally
+- [x] Create GitHub repository and add starter files
+- [x] Verify Python 3.13.17 in VS Code terminal
+- [x] Execute the first Python program successfully
+- [ ] Run and test all five exercises locally
+- [ ] Complete the baseline assessment with genuine results
+- [ ] Capture genuine screenshots and prepare the final report
+
+> **Integrity note:** Repository files being uploaded does not mean the exercises have been executed or mastered. Do not claim Trailhead modules, badges, or certifications unless they have actually been completed.
